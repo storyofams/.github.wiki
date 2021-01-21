@@ -1,0 +1,1 @@
+Using this as default for now: https://github.com/azu/github-label-setup
